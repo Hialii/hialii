@@ -1,8 +1,8 @@
-# Hiali Rocha ☁️
+# Hiali Rocha 🤖
 
 
 <div>
-<img align-item='center' alt='hiali-aws' height='30' width='40' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"/>
+<img align-item='center' alt='hiali-aws' height='30' width='40' src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/aws.png"/>
 <img align-item='center' alt='hiali-terraform' height='30' width='40' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg"/>
 <img align-item='center' alt='hiali-python' height='30' width='40' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"/>
 <img align-item='center' alt='hiali-docker' height='30' width='40' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg"/>
